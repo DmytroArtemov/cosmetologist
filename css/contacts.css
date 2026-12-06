@@ -1,24 +1,19 @@
 .head-section {
     background: url(../img/bg-grey-1.png) no-repeat top right,
-                url(../img/bg-grey-6.png) no-repeat 32% 0,
                 url(../img/bg-grey-2.png) no-repeat bottom right;
-    background-size: auto, contain, auto;
+    background-size: auto, auto;
     background-color: #dfe4e7;
     height: 450px;
     padding: 0;
 }
 .head-section .col-img {
-    position: relative;
     width: 100%;
     height: 100%;
     min-width: 570px;
 }
-.head-section .col-img .h1 {
-    font-size: 45px;
-    line-height: 50px;
-    position: absolute;
-    top: calc(50% - 70px);
-    left: 25%;
+.head-section .col-content .page-title {
+    margin: 0 0 15px;
+    color: #425366;
 }
 .head-section .col-content {
     margin: 0 50px;
@@ -80,4 +75,67 @@
 }
 iframe {
     width: 100%;
+}
+/* ---------------- Media ---------------- */
+
+@media (max-width: 1024px) {
+    .head-section .col-img {
+        width: 55%;
+        min-width: 0;
+    }
+    .head-section .col-content {
+        width: 45%;
+        margin: 0 0 0 20px;
+    }
+    .contact-section .flex-box {
+        justify-content: space-between;
+    }
+    .contact-section .col-contact {
+        width: 40%;
+    }
+    .contact-section .col-map {
+        width: 55%;
+    }
+}
+
+@media (max-width: 768px) {
+    .head-section {
+        height: auto;
+    }
+    .head-section .flex-box {
+        flex-direction: column;
+    }
+    .head-section .col-img {
+        width: 100%;
+        height: auto;
+    }
+    .head-section .col-img img {
+        max-height: 300px;
+        margin: 0 auto;
+    }
+    .head-section .col-content {
+        width: 100%;
+        margin: 0;
+        padding: 30px 0;
+        text-align: center;
+    }
+    .head-section .col-content .h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+    .contact-section .flex-box {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .contact-section .col-contact,
+    .contact-section .col-map {
+        width: 100%;
+    }
+    .contact-section .col-map {
+        border-width: 5px;
+    }
+    .contact-section iframe {
+        display: block;
+        height: 300px;
+    }
 }

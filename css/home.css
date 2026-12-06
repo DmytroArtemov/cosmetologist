@@ -25,104 +25,189 @@
 
 /* --------------------- */
 
-.main-technical-section {
-    text-align: left;
-    padding: 0;
+.main-technical-section .list-blocks {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
 }
 
-.main-technical-section .flex-box {
-    align-items: flex-start;
-    gap: 0 30px;
-}
-
-.main-technical-section .left-box {
-    width: 33%;
-}
-
-.main-technical-section .left-box .approach {
-    width: 100%;
-    background: #fff;
-    padding: 40px 20%;
-}
-
-.main-technical-section .left-box .photos {
+.main-technical-section .block {
     display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    width: 100%;
+    flex-direction: column;
+    aspect-ratio: 1 / 1;
     background: #fff;
-    margin: 30px 0 0;
-    padding: 40px;
+    padding: 30px;
 }
 
-.main-technical-section .left-box .photos .item {
-    width: 100px;
-    height: 150px;
-    margin: 0 10px;
-    border-radius: 10px;
-    background: #b2c5d9;
-    overflow: hidden;
+.main-technical-section .block .h2 {
+    font-size: 24px;
+    line-height: 30px;
+    margin: 0 0 15px;
 }
 
-.main-technical-section .left-box p {
-    margin: 20px 0 0;
-    max-width: 300px;
+/* static blocks */
+
+.main-technical-section .approach {
+    position: relative;
+    justify-content: center;
 }
 
-.main-technical-section .midle-box {
-    width: 33%;
-    padding: 40px;
+/* same arcs as the contact block, turned over into the top left corner */
+.main-technical-section .approach:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    /* the layer is rotated, so "right bottom" here ends up top left */
+    background: url(../img/bg-grey-2.png) no-repeat right bottom;
+    background-size: 129px 84px; /* 70% of 184x120 */
+    transform: rotate(180deg);
+    pointer-events: none;
 }
 
-.main-technical-section .midle-box .h2 {
-    margin: 0 0 20px;
+.main-technical-section .approach > * {
+    position: relative;
 }
 
-.main-technical-section .right-box {
-    width: 33%;
-    text-align: left;
+.main-technical-section .contact {
+    background: url(../img/bg-grey-2.png) no-repeat right bottom #fff;
+    background-size: 129px 84px; /* 70% of 184x120 */
 }
 
-.main-technical-section .right-box .offered {
-    background: #fff;
-    padding: 40px;
-}
-
-.main-technical-section .right-box .offered .h3 {
-    margin: 20px 0 0;
-}
-
-.main-technical-section .right-box .offered .list-proc {
-    margin: 20px 0 0 20px;
-}
-
-.main-technical-section .right-box .offered .list-icon {
+.main-technical-section .contact .list-contact-item {
     display: flex;
-    justify-content: flex-start;
     align-items: center;
-    gap: 0 10px;
-    margin: 20px 0 0;
+    margin: 0 0 10px;
 }
 
-/* ---------------------------------- */
-
-.contact {
-    margin: 40px 0 0;
-    background: url(../img/bg-grey-3.png) no-repeat right center #fff;
-    padding: 40px;
-}
-
-.contact .list-contact {
-    margin: 20px 0 0;
-}
-.contact .list-contact .list-contact-item {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    margin: 5px 0 0;
-}
-.contact .list-contact .list-contact-item i {
-    width: 40px;
-    text-align: center;
+.main-technical-section .contact .list-contact-item i {
+    width: 30px;
     color: #425366;
+}
+
+/* link blocks */
+
+.main-technical-section .block-link {
+    border: 2px solid rgba(66, 83, 102, 0.3);
+    color: #000;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.main-technical-section .block-link .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    margin: 0 0 20px;
+    border-radius: 50%;
+    background: #dfe4e7;
+    color: #425366;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.main-technical-section .block-link p {
+    color: #3f4346;
+}
+
+.main-technical-section .block-link .more {
+    margin: auto 0 0;
+    color: #a26b45;
+}
+
+.main-technical-section .block-link .more i {
+    margin: 0 0 0 5px;
+    transition: transform 0.3s;
+}
+
+.main-technical-section .block-link:hover,
+.main-technical-section .block-link:focus-visible {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(66, 83, 102, 0.15);
+}
+
+.main-technical-section .block-link:hover .icon,
+.main-technical-section .block-link:focus-visible .icon {
+    background: #425366;
+    color: #fff;
+}
+
+.main-technical-section .block-link:hover .more i,
+.main-technical-section .block-link:focus-visible .more i {
+    transform: translateX(5px);
+}
+
+.main-technical-section .block-link:active {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(66, 83, 102, 0.15);
+}
+
+/* ---------------- Media ---------------- */
+
+/* narrow desktop: three columns are tight, so the squares get less inner padding */
+@media (max-width: 1100px) {
+    .main-technical-section .block {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .head-section .col-img {
+        width: 55%;
+        min-width: 0;
+    }
+    .head-section .col-content {
+        width: 45%;
+        margin: 0 0 0 20px;
+    }
+    .main-technical-section .list-blocks {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .head-section {
+        height: auto;
+    }
+    .head-section .flex-box {
+        flex-direction: column;
+    }
+    .head-section .col-img {
+        width: 100%;
+        height: auto;
+    }
+    .head-section .col-img img {
+        max-height: 300px;
+        margin: 0 auto;
+    }
+    .head-section .col-content {
+        width: 100%;
+        margin: 0;
+        padding: 30px 0;
+        text-align: center;
+    }
+    .head-section .col-content .h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+    .main-technical-section .block {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-technical-section .list-blocks {
+        grid-template-columns: 1fr;
+    }
+    .main-technical-section .block {
+        aspect-ratio: auto;
+    }
+    .main-technical-section .block-link .more {
+        margin: 15px 0 0;
+    }
+    /* room for the arcs above the text */
+    .main-technical-section .approach {
+        padding-top: 100px;
+    }
 }

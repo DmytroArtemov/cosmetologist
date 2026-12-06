@@ -1,0 +1,177 @@
+.head-section {
+    background: url(../img/bg-grey-1.png) no-repeat top right,
+                url(../img/bg-grey-2.png) no-repeat bottom right;
+    background-size: auto, auto;
+    background-color: #dfe4e7;
+    height: 450px;
+    padding: 0;
+}
+.head-section .col-img {
+    width: 100%;
+    height: 100%;
+    min-width: 570px;
+}
+.head-section .col-content {
+    margin: 0 50px;
+}
+.head-section .col-content .h1 {
+    font-size: 42px;
+    line-height: 48px;
+}
+.head-section .col-content .h3 {
+    font-family: 'Alumni Sans Pinstripe';
+    font-weight: 900;
+    margin: 10px 0 20px;
+}
+
+/* --------------------- */
+
+.faq-section {
+    background: url(../img/bg-grey-3.png) no-repeat center right;
+}
+.faq-section .list-faq {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.faq-section .list-faq-item {
+    background: #fff;
+    padding: 30px;
+}
+.faq-section .list-faq-item:nth-child(even) {
+    background: rgba(255, 255, 255, 0.5);
+}
+.faq-section .list-faq-item .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0 15px;
+    margin: 0 0 15px;
+}
+.faq-section .list-faq-item .title .h3 {
+    color: #000;
+    font-size: 22px;
+    line-height: 28px;
+}
+.faq-section .list-faq-item .title .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #dfe4e7;
+    color: #425366;
+}
+.faq-section .list-faq-item p {
+    color: #3f4346;
+}
+.faq-section .list-faq-item .list-dots .list-item {
+    margin: 0 0 8px;
+    color: #3f4346;
+}
+.faq-section .list-faq-item .list-types {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 10px;
+}
+.faq-section .list-faq-item .list-types li {
+    display: flex;
+    align-items: center;
+    gap: 0 10px;
+    color: #3f4346;
+}
+.faq-section .list-faq-item .list-types .dot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f3e3dc;
+    color: #c98b78;
+    font-size: 14px;
+}
+.faq-section .list-faq-item .list-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    margin: 20px 0 0;
+}
+.faq-section .list-faq-item .list-chips li {
+    display: flex;
+    align-items: center;
+    gap: 0 8px;
+}
+.faq-section .list-faq-item .list-chips i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #425366;
+    color: #425366;
+}
+
+/* --------------------- */
+
+.ready-section {
+    text-align: center;
+}
+.ready-section .btn {
+    margin: 20px 0 0;
+    padding: 10px 30px;
+}
+
+/* ---------------- Media ---------------- */
+
+@media (max-width: 1024px) {
+    .head-section .col-img {
+        width: 55%;
+        min-width: 0;
+    }
+    .head-section .col-content {
+        width: 45%;
+        margin: 0 0 0 20px;
+    }
+    .faq-section .list-faq {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .head-section {
+        height: auto;
+    }
+    .head-section .flex-box {
+        flex-direction: column;
+    }
+    .head-section .col-img {
+        width: 100%;
+        height: auto;
+    }
+    .head-section .col-img img {
+        max-height: 300px;
+        margin: 0 auto;
+    }
+    .head-section .col-content {
+        width: 100%;
+        margin: 0;
+        padding: 30px 0;
+        text-align: center;
+    }
+    .head-section .col-content .h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+    .faq-section .list-faq {
+        grid-template-columns: 1fr;
+    }
+    .faq-section .list-faq-item {
+        padding: 20px;
+    }
+}

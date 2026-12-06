@@ -1,27 +1,312 @@
 .head-section {
     background: url(../img/bg-grey-1.png) no-repeat top right,
-                url(../img/bg-grey-6.png) no-repeat 32% 0,
-                url(../img/bg-grey-2.png) no-repeat bottom right;
-    background-size: auto, contain, auto;
+        url(../img/bg-grey-2.png) no-repeat bottom right;
+    background-size: auto, auto;
     background-color: #dfe4e7;
+    height: 450px;
     padding: 0;
 }
+
+.head-section .col-img {
+    width: 100%;
+    height: 100%;
+    min-width: 570px;
+}
+
 .head-section .col-content {
-    padding: 120px 0;
+    margin: 0 50px;
 }
-.head-section .col-content i {
-    display: inline-block;
-    font-size: 30px;
+
+.head-section .col-content .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0 10px;
+    margin: 0 0 20px;
+    font-size: 16px;
+}
+
+.head-section .col-content .back i {
+    font-size: 24px;
     color: #425366;
-    margin: 0 0 40px;
 }
+
 .head-section .col-content .h1 {
-    font-size: 50px;
+    font-size: 42px;
+    line-height: 48px;
 }
+
 .head-section .col-content .h3 {
     font-family: 'Alumni Sans Pinstripe';
     font-weight: 900;
-    margin: 20px 0;
+    margin: 10px 0 20px;
 }
 
 /* --------------------- */
+
+.procedure-section {
+    background: url(../img/bg-grey-3.png) no-repeat center right;
+}
+
+.procedure-section .flex-box {
+    align-items: stretch;
+    gap: 0 30px;
+}
+
+.procedure-section .col-about {
+    width: 35%;
+    padding: 30px 0;
+}
+
+.procedure-section .col-about .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0 20px;
+}
+
+.procedure-section .col-about .title .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #dfe4e7;
+    color: #425366;
+}
+
+.procedure-section .col-about .list-about {
+    border-bottom: 1px solid #d6dbde;
+    padding: 0 0 20px;
+}
+
+.procedure-section .col-about .list-about li {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    color: #3f4346;
+}
+
+.procedure-section .col-about .list-about li i {
+    width: 30px;
+    min-width: 30px;
+    color: #425366;
+}
+
+.procedure-section .col-result {
+    width: 60%;
+    background: #fff;
+    padding: 30px;
+    text-align: center;
+}
+
+.procedure-section .col-result .h3 {
+    color: #000;
+    margin: 0 0 20px;
+}
+
+.procedure-section .slider-wrap {
+    position: relative;
+    padding: 0 40px;
+}
+
+.procedure-section .result-slider {
+    padding: 0 0 40px;
+}
+
+.procedure-section .result-slider .swiper-slide {
+    display: flex;
+    justify-content: center;
+    gap: 0 10px;
+}
+
+.procedure-section .result-slider .photo {
+    position: relative;
+    width: 50%;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #dfe4e7;
+}
+
+.procedure-section .result-slider .photo img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.procedure-section .result-slider .photo span {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    padding: 2px 12px;
+    border-radius: 7px;
+    background: rgba(66, 83, 102, 0.7);
+    color: #fff;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.procedure-section .slider-wrap .swiper-button-prev,
+.procedure-section .slider-wrap .swiper-button-next {
+    color: #b2c5d9;
+    --swiper-navigation-size: 24px;
+    margin-top: -32px;
+}
+
+.procedure-section .slider-wrap .swiper-button-prev {
+    left: 0;
+}
+
+.procedure-section .slider-wrap .swiper-button-next {
+    right: 0;
+}
+
+.procedure-section .result-slider .swiper-pagination-bullet-active {
+    background: #425366;
+}
+
+/* --------------------- */
+
+.questions-section {
+    text-align: center;
+}
+
+.questions-section .list-questions {
+    max-width: 700px;
+    margin: 20px auto 30px;
+    text-align: left;
+}
+
+.questions-section .question {
+    border-bottom: 1px solid #d6dbde;
+}
+
+.questions-section .question summary {
+    position: relative;
+    padding: 15px 30px 15px 0;
+    font-family: 'Oswald';
+    font-weight: 300;
+    cursor: pointer;
+    list-style: none;
+}
+
+.questions-section .question summary::-webkit-details-marker {
+    display: none;
+}
+
+.questions-section .question summary:after {
+    content: '+';
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    color: #425366;
+    transition: 0.3s;
+}
+
+.questions-section .question[open] summary:after {
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.questions-section .question p {
+    padding: 0 0 15px;
+    color: #3f4346;
+}
+
+.questions-section .btn {
+    padding: 10px 30px;
+}
+
+/* ---------------- Media ---------------- */
+
+@media (max-width: 1024px) {
+    .head-section .col-img {
+        width: 55%;
+        min-width: 0;
+    }
+
+    .head-section .col-content {
+        width: 45%;
+        margin: 0 0 0 20px;
+    }
+
+    .procedure-section .col-about {
+        width: 40%;
+    }
+
+    .procedure-section .col-result {
+        width: 55%;
+    }
+}
+
+@media (max-width: 768px) {
+    .head-section {
+        height: auto;
+    }
+
+    .head-section .flex-box {
+        flex-direction: column;
+    }
+
+    .head-section .col-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .head-section .col-img img {
+        max-height: 300px;
+        margin: 0 auto;
+    }
+
+    .head-section .col-content {
+        width: 100%;
+        margin: 0;
+        padding: 30px 0;
+        text-align: center;
+    }
+
+    .head-section .col-content .h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .head-section .col-content .back {
+        margin: 0 0 15px;
+    }
+
+    .procedure-section .flex-box {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .procedure-section .col-about,
+    .procedure-section .col-result {
+        width: 100%;
+    }
+
+    .procedure-section .col-about {
+        padding: 0;
+    }
+
+    .procedure-section .col-result {
+        padding: 20px 10px;
+    }
+
+    .procedure-section .slider-wrap {
+        padding: 0 30px;
+    }
+
+    .procedure-section .result-slider .photo img {
+        height: 140px;
+    }
+
+    .questions-section .list-questions {
+        margin: 10px 0 30px;
+    }
+
+    .questions-section .question summary {
+        font-size: 16px;
+    }
+}

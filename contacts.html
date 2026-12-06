@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cosmetologist</title>
+    <title>Косметологія</title>
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="./img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="./css/main.css">
@@ -14,11 +17,13 @@
     <header class="header">
         <div class="wrapper">
             <div class="flex-box">
-                <a href="/" class="logo"><img src="./img/logo.png" alt=""></a>
+                <a href="./index.html" class="logo"><img src="./img/logo.png" alt="Косметологія"></a>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
                 <ul class="menu">
                     <li><a href="./certifications.html">Сертифікати</a></li>
                     <li><a href="./services.html">Послуги</a></li>
                     <li><a href="./testimonials.html">Відгуки</a></li>
+                    <li><a href="./faq.html">Питання</a></li>
                     <li><a href="./contacts.html" class="active">Контакти</a></li>
                 </ul>
             </div>
@@ -29,10 +34,9 @@
         <section class="head-section">
             <div class="wrapper">
                 <div class="flex-box">
-                    <div class="col-img">
-                        <h1 class="h1">Контакти та<br> Місцезнаходження</h1>
-                    </div>
+                    <div class="col-img"></div>
                     <div class="col-content">
+                        <h1 class="h1 page-title">Контакти та<br> Місцезнаходження</h1>
                         <h1 class="h1">Доктор Ім'я Лікаря - Дерматолог та косметолог</h1>
                         <h3 class="h3">Передове лікування акне та омолодження шкіри</h2>
                         <button class="btn">Замовити консультацію</button>
@@ -73,5 +77,6 @@
         </section>
     </main>
 
+    <script src="./js/script.js"></script>
 </body>
 </html>

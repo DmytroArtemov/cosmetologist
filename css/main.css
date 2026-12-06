@@ -167,3 +167,134 @@ a.link:hover {
 
 /* ---------------- */
 
+
+.header .burger {
+    display: none;
+}
+
+/* ---------------- Media ---------------- */
+
+@media (max-width: 1024px) {
+    .wrapper {
+        padding: 0 20px;
+    }
+
+    section {
+        padding: 30px 0;
+    }
+
+    .header .menu a {
+        margin: 0 0 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 17px;
+    }
+
+    .h1 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .h3 {
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    .header {
+        position: relative;
+        z-index: 10;
+    }
+
+    .header .logo {
+        max-width: 40px;
+    }
+
+    .header .burger {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        background: none;
+        border: none;
+    }
+
+    .header .burger span,
+    .header .burger span:before,
+    .header .burger span:after {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: #425366;
+        transition: 0.3s;
+    }
+
+    .header .burger span {
+        position: relative;
+    }
+
+    .header .burger span:before,
+    .header .burger span:after {
+        content: '';
+        position: absolute;
+        left: 0;
+    }
+
+    .header .burger span:before {
+        top: -7px;
+    }
+
+    .header .burger span:after {
+        top: 7px;
+    }
+
+    .header.menu-open .burger span {
+        background: transparent;
+    }
+
+    .header.menu-open .burger span:before {
+        top: 0;
+        transform: rotate(45deg);
+    }
+
+    .header.menu-open .burger span:after {
+        top: 0;
+        transform: rotate(-45deg);
+    }
+
+    .header .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: #fff;
+        padding: 10px 0 20px;
+        box-shadow: 0px 10px 10px 0px rgba(0,0,0,0.1);
+    }
+
+    .header.menu-open .menu {
+        display: flex;
+    }
+
+    .header .menu a {
+        display: block;
+        margin: 0;
+        padding: 10px 0;
+        font-size: 20px;
+    }
+
+    .btn {
+        padding: 8px 20px;
+    }
+}

@@ -1,25 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cosmetologist</title>
+    <title>Косметологія</title>
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
     <link rel="stylesheet" href="../css/reset.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="../css/single.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 </head>
 <body>
 
     <header class="header">
         <div class="wrapper">
             <div class="flex-box">
-                <a href="/" class="logo"><img src="./img/logo.png" alt=""></a>
+                <a href="../index.html" class="logo"><img src="../img/logo.png" alt="Косметологія"></a>
+                <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
                 <ul class="menu">
-                    <li><a href="./certifications.html">Сертифікати</a></li>
-                    <li><a href="./services.html">Послуги</a></li>
-                    <li><a href="./testimonials.html">Відгуки</a></li>
-                    <li><a href="./contacts.html">Контакти</a></li>
+                    <li><a href="../certifications.html">Сертифікати</a></li>
+                    <li><a href="../services.html" class="active">Послуги</a></li>
+                    <li><a href="../testimonials.html">Відгуки</a></li>
+                    <li><a href="../faq.html">Питання</a></li>
+                    <li><a href="../contacts.html">Контакти</a></li>
                 </ul>
             </div>
         </div>
@@ -28,15 +35,92 @@
     <main class="single-page">
         <section class="head-section">
             <div class="wrapper">
-                <div class="col-content">
-                    <a href="./services.html" class="link"><i class="fa-solid fa-circle-chevron-left"></i></a>
-                    <h1 class="h1">Акне та постакне</h1>
-                    <h3 class="h3">Передове лікування акне та омолодження шкіри</h2>
-                    <button class="btn">Замовити консультацію</button>
+                <div class="flex-box">
+                    <div class="col-img">
+                        <img src="../img/bg-head.png" alt="">
+                    </div>
+                    <div class="col-content">
+                        <a href="../services.html" class="link back"><i class="fa-solid fa-circle-chevron-left"></i>Усі послуги</a>
+                        <h1 class="h1">Корекція зморшок обличчя</h1>
+                        <p class="h3">Гладка та молода шкіра без зайвих зусиль</p>
+                        <button class="btn">Замовити консультацію</button>
+                    </div>
                 </div>
+            </div>
+        </section>
+
+        <section class="procedure-section">
+            <div class="wrapper">
+                <div class="flex-box">
+                    <div class="col-about">
+                        <div class="title">
+                            <h2 class="h2">Про процедуру</h2>
+                            <span class="icon"><i class="fa-solid fa-syringe"></i></span>
+                        </div>
+                        <ul class="list-about">
+                            <li><i class="fa-regular fa-face-smile"></i>Динамічні та статичні зморшки</li>
+                            <li><i class="fa-solid fa-location-crosshairs"></i>Зони корекції</li>
+                            <li><i class="fa-solid fa-flask"></i>Як працюють філери</li>
+                            <li><i class="fa-regular fa-clock"></i>Період відновлення</li>
+                            <li><i class="fa-solid fa-chart-line"></i>Очікуваний результат</li>
+                            <li><i class="fa-regular fa-calendar"></i>Тривалість ефекту</li>
+                        </ul>
+                    </div>
+                    <div class="col-result">
+                        <h2 class="h3">До і після</h2>
+                        <div class="slider-wrap">
+                            <div class="swiper result-slider">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="photo"><img src="../img/single-before-1.jpg" alt="До процедури"><span>До</span></div>
+                                        <div class="photo"><img src="../img/single-after-1.jpg" alt="Після процедури"><span>Після</span></div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="photo"><img src="../img/single-before-1.jpg" alt="До процедури"><span>До</span></div>
+                                        <div class="photo"><img src="../img/single-after-1.jpg" alt="Після процедури"><span>Після</span></div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="photo"><img src="../img/single-before-1.jpg" alt="До процедури"><span>До</span></div>
+                                        <div class="photo"><img src="../img/single-after-1.jpg" alt="Після процедури"><span>Після</span></div>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination"></div>
+                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="questions-section">
+            <div class="wrapper">
+                <h2 class="h2">Поширені питання</h2>
+                <div class="list-questions">
+                    <details class="question">
+                        <summary>Чи боляче робити процедуру?</summary>
+                        <p>Процедура проходить з місцевою анестезією, тому відчуття мінімальні. Більшість пацієнтів описують їх як легке поколювання.</p>
+                    </details>
+                    <details class="question">
+                        <summary>Коли буде помітний результат?</summary>
+                        <p>Перші зміни видно одразу, остаточний результат — через 10–14 днів, коли зникне набряк.</p>
+                    </details>
+                    <details class="question">
+                        <summary>Скільки триматиметься ефект?</summary>
+                        <p>Залежно від препарату та зони — від 6 до 12 місяців. Для підтримки результату рекомендуємо повторну процедуру.</p>
+                    </details>
+                    <details class="question">
+                        <summary>Чи є протипоказання?</summary>
+                        <p>Так: вагітність і годування груддю, запалення в зоні корекції, гострі інфекції та деякі хронічні захворювання. Усе обговорюємо на консультації.</p>
+                    </details>
+                </div>
+                <button class="btn">Отримати персональну консультацію</button>
             </div>
         </section>
     </main>
 
+    <script src="../js/script.js"></script>
+    <script src="../js/single.js"></script>
 </body>
 </html>
