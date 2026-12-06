@@ -172,6 +172,38 @@ a.link:hover {
     display: none;
 }
 
+/* ---------------- Page header (same on every page except the service page) ---------------- */
+
+.head-section {
+    background: url(../img/bg-grey-1.png) no-repeat top right,
+                url(../img/bg-grey-2.png) no-repeat bottom right;
+    background-color: #dfe4e7;
+    height: 450px;
+    padding: 0;
+}
+
+/* fixed photo column, so the header looks the same whatever the text length */
+.head-section .col-img {
+    flex-shrink: 0;
+    width: 58%;
+    height: 100%;
+}
+
+.head-section .col-content {
+    margin: 0 50px;
+}
+
+.head-section .col-content .page-title {
+    margin: 0 0 15px;
+    color: #425366;
+}
+
+.head-section .col-content .h3 {
+    font-family: 'Alumni Sans Pinstripe';
+    font-weight: 900;
+    margin: 10px 0;
+}
+
 /* ---------------- Media ---------------- */
 
 @media (max-width: 1024px) {
@@ -184,6 +216,15 @@ a.link:hover {
     }
 
     .header .menu a {
+        margin: 0 0 0 20px;
+    }
+
+    .head-section .col-img {
+        width: 55%;
+    }
+
+    .head-section .col-content {
+        width: 45%;
         margin: 0 0 0 20px;
     }
 }
@@ -296,5 +337,35 @@ a.link:hover {
 
     .btn {
         padding: 8px 20px;
+    }
+
+    .head-section {
+        height: auto;
+    }
+
+    .head-section .flex-box {
+        flex-direction: column;
+    }
+
+    .head-section .col-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .head-section .col-img img {
+        max-height: 300px;
+        margin: 0 auto;
+    }
+
+    .head-section .col-content {
+        width: 100%;
+        margin: 0;
+        padding: 30px 0;
+        text-align: center;
+    }
+
+    .head-section .col-content .h1 {
+        font-size: 28px;
+        line-height: 34px;
     }
 }
