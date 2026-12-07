@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <!-- logo mark: line lotus in a thin circle, same lotus as the favicon -->
+    <circle cx="32" cy="32" r="30" fill="none" stroke="#425366" stroke-width="1.5"/>
+    <g stroke="#425366" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M32 14 C40 22 40 33 32 42 C24 33 24 22 32 14 Z" fill="#b2c5d9"/>
+        <path d="M32 42 C27.5 33 20 29 13 29 C13 37 20.5 44 32 42 Z" fill="none"/>
+        <path d="M32 42 C36.5 33 44 29 51 29 C51 37 43.5 44 32 42 Z" fill="none"/>
+        <path d="M22 49 H42" fill="none"/>
+    </g>
+</svg>

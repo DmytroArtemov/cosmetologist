@@ -51,42 +51,10 @@
 .philosophy-section {
     background: url(../img/bg-grey-3.png) no-repeat center right;
 }
-.philosophy-section .flex-box {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-.philosophy-section .col-left,
-.philosophy-section .col-right {
-    width: 40%;
-}
-.philosophy-section .col-left .h2 {
+.philosophy-section .h2 {
     margin: 0 0 20px;
 }
-.philosophy-section .col-right .avatar {
-    width: 200px;
-    height: 200px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto 20px;
-    border-radius: 50%;
-    overflow: hidden;
-    background: #D6DBDE;
-}
-.philosophy-section .col-right .social {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 25px;
-    gap: 0 10px;
-}
-.philosophy-section .col-right .social a {
-    color: #425366;
-}
-.philosophy-section .col-right .social a:hover {
-    color: #1d2630;
-}
+
 /* ---------------- Media ---------------- */
 
 @media (max-width: 1024px) {

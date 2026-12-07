@@ -208,7 +208,88 @@
     color: #3f4346;
 }
 
-.questions-section .btn {
+/* --------------------- */
+
+.reviews-section {
+    text-align: center;
+}
+
+.reviews-section .slider-wrap {
+    position: relative;
+    margin: 20px 0 30px;
+    padding: 0 50px;
+}
+
+.reviews-section .reviews-slider {
+    padding: 0 0 40px;
+}
+
+.reviews-section .swiper-slide {
+    display: flex;
+    align-items: flex-start;
+    height: auto;
+    border: 5px solid #dfe4e7;
+    border-radius: 20px;
+    padding: 20px;
+    background: #fff;
+    text-align: left;
+}
+
+/* first letter of the name until there are photos */
+.reviews-section .avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    min-width: 70px;
+    height: 70px;
+    margin: 0 15px 0 0;
+    border-radius: 50%;
+    background: #dfe4e7;
+    color: #425366;
+    font-family: 'Oswald';
+    font-size: 28px;
+}
+
+.reviews-section .name {
+    font-family: 'Oswald';
+    margin: 0 0 5px;
+}
+
+.reviews-section .stars {
+    display: flex;
+    gap: 0 3px;
+    color: #425366;
+    font-size: 14px;
+}
+
+.reviews-section .text {
+    margin: 10px 0 0;
+    font-size: 15px;
+    line-height: 18px;
+    color: #3f4346;
+}
+
+.reviews-section .slider-wrap .swiper-button-prev,
+.reviews-section .slider-wrap .swiper-button-next {
+    color: #b2c5d9;
+    --swiper-navigation-size: 24px;
+    margin-top: -32px;
+}
+
+.reviews-section .slider-wrap .swiper-button-prev {
+    left: 0;
+}
+
+.reviews-section .slider-wrap .swiper-button-next {
+    right: 0;
+}
+
+.reviews-section .swiper-pagination-bullet-active {
+    background: #425366;
+}
+
+.reviews-section .btn {
     padding: 10px 30px;
 }
 
@@ -268,6 +349,15 @@
 
     .procedure-section .result-slider .photo img {
         height: 140px;
+    }
+
+    .reviews-section .slider-wrap {
+        padding: 0;
+    }
+
+    .reviews-section .slider-wrap .swiper-button-prev,
+    .reviews-section .slider-wrap .swiper-button-next {
+        display: none;
     }
 
     .questions-section .list-questions {
